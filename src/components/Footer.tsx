@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import { Phone, Mail, MapPin } from "lucide-react";
 
@@ -31,12 +30,12 @@ export default function Footer() {
           {/* Col 1: Company info */}
           <div className="md:col-span-4">
             <Link href="/" aria-label="Gusbo Bygg - startsida" className="inline-block mb-6 hover:opacity-80 transition-opacity">
-              <Image
-                src="/logo-liggande.png"
+              <img
+                src="/logo-liggande.svg"
                 alt="Aktiebolaget Gusbo Bygg"
                 width={1550}
                 height={384}
-                className="h-11 w-auto object-contain"
+                className="h-11 w-auto"
               />
             </Link>
             <p className="text-gb-slate text-sm leading-relaxed mb-5">

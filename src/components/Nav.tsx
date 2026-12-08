@@ -1,7 +1,6 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Phone, Menu, X } from "lucide-react";
@@ -56,13 +55,12 @@ export default function Nav() {
             }}
             className="hover:opacity-80 transition-opacity"
           >
-            <Image
-              src="/logo-liggande.png"
+            <img
+              src="/logo-liggande.svg"
               alt="Aktiebolaget Gusbo Bygg"
               width={1550}
               height={384}
-              priority
-              className="h-10 md:h-12 w-auto object-contain"
+              className="h-10 md:h-12 w-auto"
             />
           </Link>
 

@@ -7,7 +7,6 @@ const montserrat = Montserrat({
   variable: "--font-montserrat",
   subsets: ["latin"],
   display: "swap",
-  weight: ["400", "600", "700", "800"],
 });
 
 export const metadata: Metadata = {
